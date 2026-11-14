@@ -2,7 +2,6 @@
 
 using Microsoft.AspNetCore.Mvc;
 using YourFitness.Application;
-using YourFitness.Domain;
 
 namespace YourFitness.API.controllers;
 
@@ -31,5 +30,13 @@ public class UsersController : ControllerBase
     {
         var jsonWebToken = await _service.Login(request.username, request.password);
         return jsonWebToken is null ? Unauthorized() : Ok(new { jsonWebToken });
+    }
+
+    // Check if a username exists in the database
+    [HttpGet("userExists/{username}")]
+    public async Task<IActionResult> UserExists(string username)
+    {
+        var usernameExists = await _service.UsernameExists(username);
+        return Ok(usernameExists);
     }
 }

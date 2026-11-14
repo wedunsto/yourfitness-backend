@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("YourFitness.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+475a082d9d0703d969b4cef37b1eb681ab8a7086")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f49db607cc1f65f61a1b13a4782bcf05ed874a3")]
 [assembly: System.Reflection.AssemblyProductAttribute("YourFitness.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("YourFitness.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

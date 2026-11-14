@@ -38,4 +38,12 @@
 
         return _tokenService.CreateToken(existingUser);
     }
+
+    // Check if a username exists in the database
+    public async Task<bool> UsernameExists(string username)
+    {
+        var existingUser = await _repository.GetUserAsync(username);
+
+        return existingUser is not null;
+    }
 }
